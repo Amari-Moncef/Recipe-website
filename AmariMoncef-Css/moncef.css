@@ -1,0 +1,412 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color:rgb(246, 246, 255);
+    font-family: "Outfit", sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 65px;
+    min-height: 100vh;
+    position: relative;
+}
+a{
+    color: azure;
+    text-decoration: none;
+    font-weight: bold;
+}
+header nav a{
+    position: relative;
+    width: max-content;
+}
+header nav a:hover{
+    color: rgba(175, 237, 250, 0.8);
+    transition-duration: 300ms;
+}
+header{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 20px;
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 99;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+}
+header nav{
+    display: flex;
+    justify-content: space-between;
+    background-color:rgba(89, 106, 145, 0.6);
+    width: 30%;
+    padding: 10px;
+    border-radius: 30px;
+}
+main{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    gap: 100px;
+    margin-top: 80px;
+
+}
+main #Search{
+    padding: 100px;
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color:white;
+    box-shadow: 0px 10px 20px rgb(201, 215, 216);
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    margin-top: 150px;
+}
+main #Search input,main #Search button{
+    width:75%;
+    padding: 10px;
+    border-radius: 30px;
+    font-family: "Outfit", sans-serif;
+}
+main #Search input{
+    margin-bottom: 15px;
+    border: 2px gray solid;
+}
+main #Search button,main #pizza button ,main .eat button{
+    font-size: large;
+    font-size: bold;
+    background-color: black;
+    color: azure;
+    border: none;
+    cursor: pointer;
+}
+main  #Search button:hover{
+    width: 80%;
+    transition-duration: 250ms;
+}
+#pizza,#pasta{
+    padding: 50px;
+    background-color: white;
+    border-radius: 30px;
+    width: 25%;
+    box-shadow: 0px 10px 20px rgb(201, 215, 216);
+}
+#Pizza{
+    background-image: url(/logo/Pizza.jpg);
+}
+#Pasta{
+    background-image: url(/logo/Pasta1.jpg);
+}
+#pizza{
+    background-image: url(/logo/Pizza.jpg);
+}
+#pasta{
+    background-image: url(/logo/Pasta1.jpg);
+}
+#Recips>div{
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    color: azure;
+}
+#Recips{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+}
+#Recips button{
+    background-color: black;
+    color: white;
+    width: 75%;
+    border-radius: 30px;
+    padding: 10px;
+    font-size: large;
+    cursor: pointer;
+    border: none;
+}
+.title{
+    border-bottom: 5px black solid;
+}
+#Recips div button:hover{
+    box-shadow: 0px 5px 20px rebeccapurple;
+    transition-duration: 300ms;
+}
+main .eat button:hover{
+    cursor: pointer;
+    box-shadow: 0px 5px 20px lightgoldenrodyellow;
+    transition-duration: 300ms;
+}
+main>.eat{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width:100%;
+    height: 40.625rem;
+    z-index: -1;
+    border-radius: 30px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% 100%;
+    color: azure;
+}
+main>.eat>p{
+    font-weight:bold;
+    font-size:50px;
+}
+main .eat button{
+    border-radius:30px;
+    padding: 20px;
+    width: 40%;
+    cursor: pointer;
+}
+main .description>div,main .etapes>div,main .Time>div ,#Ingredient>div{
+    border-bottom: 2px black dashed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.description p,.etapes p{
+    font-size:20px;
+    color: gray;
+}
+.etapes,.Time,.description{
+    background-color: white;
+    box-shadow: 0px 10px 20px rgb(201, 215, 216);
+    width: 75%;
+    padding: 20px;
+    border-radius: 30px;
+}
+.Time>span{
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    align-items: center;
+}
+.Time>span p{
+    background-color: lightgray;
+    border-radius: 30px;
+    padding: 10px;
+}
+.Time>p{
+    font-size: 30px;
+    font-weight: bold;
+    color: lightblue;
+}
+#PageCont{
+    gap: 45px;
+}
+main .Contacts{
+    font-weight: 900;
+    letter-spacing: 3px;
+    font-size: 50px;
+    margin-bottom: 0;
+}
+main .myself{
+    margin-top: 0;
+    font-size: 25px;
+    color: gray;
+    margin-left: 50px;
+}
+#Contacts{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 50px;
+    font-size: 23px;
+    font-weight: bold;
+    background-color: white;
+    border-radius: 30px;
+    box-shadow: 0px 10px 20px rgb(201, 215, 216);
+    width: 75%;
+    padding: 50px;
+}
+#Contacts .social{
+    display:flex;
+    gap: 15px;
+    letter-spacing:5px;
+    justify-content: center;
+}
+.social>img{
+    border-radius: 30px;
+}
+#facebook{
+    box-shadow:rgb(0, 119, 255);
+}
+.social>p{
+    cursor: pointer;
+}
+#facebook>p:hover,#Linkdn>p:hover{
+    color: rgb(0, 119, 255);
+    transition-duration:300ms;
+}
+#spotify>p:hover{
+    color: rgb(0, 255, 34);
+    transition-duration:300ms;
+}
+#instagram>p:hover{
+    color: rgb(255, 0, 170);
+    transition-duration:300ms;
+}
+#youtube>p:hover{
+    color: rgb(255, 0, 0);
+    transition-duration:300ms;
+}
+#tiktok>p:hover{
+    color: rgb(140, 0, 255);
+    transition-duration:300ms;
+}
+.Time span>label{
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+.Time span>input{
+    border-radius: 30px;
+    padding: 10px;
+}
+#Ingredient{
+    width: 75%;
+    background-color: white;
+    box-shadow: 0px 10px 20px rgb(201, 215, 216);
+    padding: 20px;
+    border-radius: 30px;
+}
+#Ingredient #parties{
+    display: grid;
+    grid-template-columns:repeat(2,1fr);
+    gap: 20px;
+    padding: 15px;
+    border: none;
+}
+#Ingredient #parties section{
+    background-color: rgba(0, 255, 255, 0.082);
+    box-shadow: 0px 10px 20px rgb(201, 215, 216);
+    border-radius: 30px;
+    border-color: rgba(95, 95, 216, 0.486);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#Ingredient #parties section>h3{
+    font-size: 30px;
+    font-weight: bold;
+    width: 95%;
+}
+#Ingredient #parties section>ol{
+    font-size: 20px;
+    color: gray;
+    font-weight: bold;
+}
+.dark{
+    background-color: rgb(34, 34, 34);
+    transition-duration: 300ms;
+}
+.light{ 
+    transition-duration: 300ms;
+}
+#facebook img{
+    border-radius:50%;
+    box-shadow: 0px 5px 20px rgb(67, 103, 182);
+}
+#Linkdn img{
+    border-radius:50%;
+    box-shadow: 0px 5px 20px rgb(69, 109, 196);
+}
+#spotify img{
+    border-radius:50%;
+    box-shadow: 0px 5px 20px rgb(69, 182, 41);
+    background-color: rgb(80, 245, 39);;
+}
+#youtube img{
+    border-radius:50%;
+    box-shadow: 0px 5px 20px red;
+}
+#instagram img{
+    border-radius:50%;
+    box-shadow: 0px 5px 20px pink;
+}
+#tiktok img{
+    border-radius:50%;
+    box-shadow: 0px 5px 20px rgb(182, 41, 170);
+}
+::-webkit-scrollbar{
+    width: 8px;
+}
+::-webkit-scrollbar-thumb{
+    border-radius: 10px;
+    background-color:lightblue;
+}
+.fleche{
+    position: fixed;
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 100;
+    right: 0px;
+    bottom: 20px;
+}
+header h1{
+    color: rgb(128, 128, 128);
+}
+li span{
+    padding: 6px;
+    text-align: center; 
+    font-weight: bold;
+    border-radius: 30px; background-color: rgba(255, 255, 255, 0.8);
+}
+li{
+    margin: 15px;
+}
+@media screen and (max-width:700px) {
+    .Time{
+        padding:30px;
+    }
+    .Time .timing{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        justify-content: space-between;
+    }
+    main{
+        margin-top: 150px;
+    }
+    #MoncefContact{
+        text-align: center;
+    }
+    header{
+        display: flex;
+        justify-content: center;
+        position: fixed;
+        right: 0;
+        left: 0;
+        padding: 5px;
+        z-index: 99;
+        background-color: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+    }
+    header nav{
+        display: flex;
+        flex-direction:column;
+        align-items: center;
+        gap: 10px;
+        padding: 5px;
+    }
+    #Ingredient #parties{
+        grid-template-columns: 1fr;
+    }
+    #Contacts{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+    }
+}
